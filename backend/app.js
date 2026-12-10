@@ -13,6 +13,7 @@ const dsaRoutes = require('./src/routes/dsaRoutes');
 const contestRoutes = require('./src/routes/contestRoutes');
 const projectRoutes = require('./src/routes/projectRoutes');
 const uploadRoutes = require('./src/routes/uploadRoutes');
+const aiRoutes = require('./src/routes/aiRoutes');
 
 const app = express();
 
@@ -21,6 +22,7 @@ app.use(cookieParser());
 app.use(cors({
     origin: [
         'http://localhost:5173',
+        "http://localhost:5174",
         'https://prep-tech-vercel-frontend.vercel.app'
     ],
     credentials: true
@@ -38,6 +40,7 @@ app.use('/api/dsa', dsaRoutes);
 app.use('/api/contests', contestRoutes);
 app.use('/api/projects', projectRoutes);
 app.use('/api/upload', uploadRoutes);
+app.use('/api/ai', aiRoutes);
 
 app.use(errorHandler);
 
