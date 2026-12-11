@@ -482,5 +482,5 @@ This project is distributed under the ISC License.
 
 **Manas Verma**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
+- GitHub: https://github.com/maady-03
+- LinkedIn: https://www.linkedin.com/in/manas-vermaa/
